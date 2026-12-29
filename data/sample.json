@@ -1,0 +1,162 @@
+{
+  "certificate_sha256": "7cbf0c83ee784661ca008f9046de3240abd65afa51f01c8dbb9948ff7df584e0",
+  "rows": 356940,
+  "classes": 286736,
+  "by_shape": {
+    "other rank 2": {
+      "rows": 347073,
+      "classes": 277458,
+      "equality": 0,
+      "gap_one": 2992
+    },
+    "4p rank 2": {
+      "rows": 542,
+      "classes": 542,
+      "equality": 146,
+      "gap_one": 163
+    },
+    "other rank 3": {
+      "rows": 9246,
+      "classes": 8658,
+      "equality": 0,
+      "gap_one": 275
+    },
+    "4p rank 3": {
+      "rows": 72,
+      "classes": 72,
+      "equality": 20,
+      "gap_one": 25
+    },
+    "4p^2 rank 3": {
+      "rows": 1,
+      "classes": 1,
+      "equality": 1,
+      "gap_one": 0
+    },
+    "4p^2 rank 2": {
+      "rows": 5,
+      "classes": 4,
+      "equality": 0,
+      "gap_one": 0
+    },
+    "other rank 4": {
+      "rows": 1,
+      "classes": 1,
+      "equality": 0,
+      "gap_one": 0
+    }
+  },
+  "prime_powers": [
+    [
+      "6241b1",
+      2,
+      5,
+      3
+    ],
+    [
+      "17161a1",
+      2,
+      4,
+      2
+    ],
+    [
+      "128881d1",
+      2,
+      7,
+      5
+    ],
+    [
+      "157609a1",
+      3,
+      4,
+      1
+    ],
+    [
+      "157609b1",
+      2,
+      4,
+      2
+    ],
+    [
+      "185761a1",
+      2,
+      6,
+      4
+    ],
+    [
+      "196249a1",
+      2,
+      4,
+      2
+    ],
+    [
+      "218089a1",
+      2,
+      4,
+      2
+    ]
+  ],
+  "allen_1_2": {
+    "rows": 18248,
+    "gap_one": 487,
+    "rank_2": 17930,
+    "rank_3": 318,
+    "classes": 17287
+  },
+  "min_gap_minus_omega_plus_one": {
+    "v2(N)=0": {
+      "rows": 77570,
+      "attain": 6413,
+      "minimum": 0,
+      "witness": "707a1"
+    },
+    "v2(N)=1": {
+      "rows": 141248,
+      "attain": 7906,
+      "minimum": 0,
+      "witness": "446d1"
+    },
+    "v2(N)=2": {
+      "rows": 26931,
+      "attain": 1530,
+      "minimum": -1,
+      "witness": "916c1"
+    },
+    "v2(N)=3": {
+      "rows": 27636,
+      "attain": 1328,
+      "minimum": 1,
+      "witness": "1576a1"
+    },
+    "v2(N)=4": {
+      "rows": 37065,
+      "attain": 626,
+      "minimum": 1,
+      "witness": "3952e1"
+    },
+    "v2(N)=5": {
+      "rows": 13581,
+      "attain": 378,
+      "minimum": 2,
+      "witness": "4064c1"
+    },
+    "v2(N)=6": {
+      "rows": 23845,
+      "attain": 174,
+      "minimum": 2,
+      "witness": "12608d1"
+    },
+    "v2(N)=7": {
+      "rows": 5990,
+      "attain": 408,
+      "minimum": 3,
+      "witness": "1664n1"
+    },
+    "v2(N)=8": {
+      "rows": 3074,
+      "attain": 108,
+      "minimum": 3,
+      "witness": "3328d1"
+    }
+  }
+}

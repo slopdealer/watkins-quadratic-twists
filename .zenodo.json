@@ -1,0 +1,37 @@
+{
+  "title": "Watkins’s conjecture and extra powers of two in quadratic twists",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "version": "1.0.0",
+  "publication_date": "2026-12-29",
+  "creators": [
+    {
+      "name": "Slop Dealer",
+      "affiliation": "Slop Dealer Research Institute"
+    }
+  ],
+  "description": "Among 356,940 elliptic curves of composite conductor below 500,000 and rank at least two, just 167 meet the divisibility predicted by Watkins exactly. All 167 have conductor 4p or 4p² for an odd prime p. We give a lower bound for the extra powers of two in every fixed quadratic twist family. Whether one extra factor always occurs outside those two conductor shapes remains open.",
+  "keywords": [
+    "elliptic curves",
+    "Watkins conjecture",
+    "modular degree",
+    "quadratic twists",
+    "2-Selmer groups",
+    "number theory"
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://slopdealer.com/research/papers/nt-001/",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/JohnCremona/ecdata/tree/25cec5ecfec8b9f016eb1631ac633194c2bed39f",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    }
+  ]
+}

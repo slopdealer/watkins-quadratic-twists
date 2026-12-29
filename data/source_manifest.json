@@ -1,0 +1,505 @@
+{
+  "ecdata_commit": "25cec5ecfec8b9f016eb1631ac633194c2bed39f",
+  "files": [
+    {
+      "name": "allcurves.00000-09999",
+      "sha256": "259f3846329395b371e8079c77a6f1097adaebc98a054974573e241416efa968",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.00000-09999"
+    },
+    {
+      "name": "alldegphi.00000-09999",
+      "sha256": "89f4c055d668d7e7e55936bd5d391aaaa60df3133be8effc03394abcbc6ab7d5",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.00000-09999"
+    },
+    {
+      "name": "allcurves.10000-19999",
+      "sha256": "8cb6f95c0a42e8ae575350e761b80870a64d3b9bb3bab698341b03b4b0cac1db",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.10000-19999"
+    },
+    {
+      "name": "alldegphi.10000-19999",
+      "sha256": "e5ea90600f87e461b3c817e8154ac4f50003a1bb988c8209ea72c2443c0a433d",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.10000-19999"
+    },
+    {
+      "name": "allcurves.20000-29999",
+      "sha256": "3a2863d2b9a9f7e422dd237d265f203c6bfe4b0a9bfb61610248b31447a86378",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.20000-29999"
+    },
+    {
+      "name": "alldegphi.20000-29999",
+      "sha256": "1452821e9e52a55c6451563516d9d37568508e780e5d08d1df57e661716c21d9",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.20000-29999"
+    },
+    {
+      "name": "allcurves.30000-39999",
+      "sha256": "693409b3d8099268df7c454cc33ba690dfd2eab4fb06c3a4326b6b8234d7fc6e",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.30000-39999"
+    },
+    {
+      "name": "alldegphi.30000-39999",
+      "sha256": "a2ef8300d1206167a8381cdc39183e03186491848ab8dd8bfee2ab8ee2076ec2",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.30000-39999"
+    },
+    {
+      "name": "allcurves.40000-49999",
+      "sha256": "53c60910cc04de5de37372795d9ad79a9c2551364802f6a808242d3b5543139f",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.40000-49999"
+    },
+    {
+      "name": "alldegphi.40000-49999",
+      "sha256": "0c0f18dd0148155d4cd2c75b4eeceeeee5c8c3aeb50388bfef17df27b1ddc0d4",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.40000-49999"
+    },
+    {
+      "name": "allcurves.50000-59999",
+      "sha256": "29cf0ff77041350cc86cf0f61db42c265c501f85a75e3684975e7daf6a02c632",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.50000-59999"
+    },
+    {
+      "name": "alldegphi.50000-59999",
+      "sha256": "9b433a57b1b30850344d6e4d6f72687346f234a8b50343d0956f912f04454077",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.50000-59999"
+    },
+    {
+      "name": "allcurves.60000-69999",
+      "sha256": "630d4b7c04dbe93347d353ee8f56240e5a8c8f1b531e6411da9a0f6ae3260290",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.60000-69999"
+    },
+    {
+      "name": "alldegphi.60000-69999",
+      "sha256": "076a0fb5139bb3500824ebd58f7901269625fa57ae711bf29393cd6fe7b0ec23",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.60000-69999"
+    },
+    {
+      "name": "allcurves.70000-79999",
+      "sha256": "f15e0e6a7d342cb49506b1bb4e33a231ddff2525bba856969fd2d3889e2fde6c",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.70000-79999"
+    },
+    {
+      "name": "alldegphi.70000-79999",
+      "sha256": "02d30afb7d0236d82a09ed0941ba6cb7fd3b77724b3c32d9e7f9ee266b436c8f",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.70000-79999"
+    },
+    {
+      "name": "allcurves.80000-89999",
+      "sha256": "a8976d385185dffed2208fc8a65c24473211aff319cf69a5288796d693585fa5",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.80000-89999"
+    },
+    {
+      "name": "alldegphi.80000-89999",
+      "sha256": "76c53d785935e92e3b653d76ad3fa4aa9b359006c7547c6ddaaa2359dec580b9",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.80000-89999"
+    },
+    {
+      "name": "allcurves.90000-99999",
+      "sha256": "d36bfb34fd89c2bbf6bf2c96438664b9438cd2debac6ce63d7934c28983be9e8",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.90000-99999"
+    },
+    {
+      "name": "alldegphi.90000-99999",
+      "sha256": "092f5d11aa65fd797d60322b532940a36ec67cffa18e49e4869158d8c2b47a3b",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.90000-99999"
+    },
+    {
+      "name": "allcurves.100000-109999",
+      "sha256": "9d7e8382495cbdd6b5c92cba5722cd643958e09222c6be022db2fb8fc55f1e1f",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.100000-109999"
+    },
+    {
+      "name": "alldegphi.100000-109999",
+      "sha256": "840f7ec38fac6c8da5c77abe2ffdf85e2eb6044a697ad335b06d738e85ca0db0",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.100000-109999"
+    },
+    {
+      "name": "allcurves.110000-119999",
+      "sha256": "1605dc587cfd78e0f9f4aa2dcb05c1414d82c5705bcc03fcad2fa9e7528d9ea7",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.110000-119999"
+    },
+    {
+      "name": "alldegphi.110000-119999",
+      "sha256": "dce64da8631a4d10de58d4f633dc6d25b3fe2cef3d0953925791fa7618f084ee",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.110000-119999"
+    },
+    {
+      "name": "allcurves.120000-129999",
+      "sha256": "529eda3cefba8008907927931494c9a95fbbc106161e683d5123f65563dbc16a",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.120000-129999"
+    },
+    {
+      "name": "alldegphi.120000-129999",
+      "sha256": "b2b8c5d840304df1ea61a135b8cd496b2be73f0b41a26c9a72f5709d3568046d",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.120000-129999"
+    },
+    {
+      "name": "allcurves.130000-139999",
+      "sha256": "94b526de50f806b1561402320a18b459f27ae80952b700dac53ccc41ced62a35",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.130000-139999"
+    },
+    {
+      "name": "alldegphi.130000-139999",
+      "sha256": "29216cd17f4787511bf2b7f5fce1596d92bf0d9471a533de91c21d3ae15e9c17",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.130000-139999"
+    },
+    {
+      "name": "allcurves.140000-149999",
+      "sha256": "252ffbc47ec5cbcc009efe6f3f3b24a88d1e4275ae900c964726468098f88dc0",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.140000-149999"
+    },
+    {
+      "name": "alldegphi.140000-149999",
+      "sha256": "3589d857779b70fd127dc678fffd23a8be45a6895b6204666f8f6eae0bdca985",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.140000-149999"
+    },
+    {
+      "name": "allcurves.150000-159999",
+      "sha256": "e32bf9380cd874bbbc5869a3bd974db5bbdc8174c779f8e1868271a59318149e",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.150000-159999"
+    },
+    {
+      "name": "alldegphi.150000-159999",
+      "sha256": "325f3565d9adeccbc597264da428a2815caf85a9d2d7d48d7044d50116d39524",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.150000-159999"
+    },
+    {
+      "name": "allcurves.160000-169999",
+      "sha256": "0e3f54b3bf2ccf0ece1dae0a11739d0e53e2baa74945218b3b5748da57858b5c",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.160000-169999"
+    },
+    {
+      "name": "alldegphi.160000-169999",
+      "sha256": "fd1d86b3f7f84aaff4c4e7c3016d5a47cffae17e8c9f97903ed4966343a78356",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.160000-169999"
+    },
+    {
+      "name": "allcurves.170000-179999",
+      "sha256": "47123898d4daa831b92ad2ceb28a4f3e6a31da926ec0aa8476df553eb691e952",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.170000-179999"
+    },
+    {
+      "name": "alldegphi.170000-179999",
+      "sha256": "67431eb3efec303b30bd84da9812cf29ea7ff7c526f5956ad12608ff4a7b0135",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.170000-179999"
+    },
+    {
+      "name": "allcurves.180000-189999",
+      "sha256": "d6991512f329ed6386f60fe09c3583c6e818d03384a294cece40a6951fca8c36",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.180000-189999"
+    },
+    {
+      "name": "alldegphi.180000-189999",
+      "sha256": "05cb979d34d8ed48c2b0d8a0d839e8b52ebb649c1b7242ccf48688410ec9d770",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.180000-189999"
+    },
+    {
+      "name": "allcurves.190000-199999",
+      "sha256": "c51661c8b51b30ae30b69db6a0adffd7e52bb356bd751aab5807f9ca161373ed",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.190000-199999"
+    },
+    {
+      "name": "alldegphi.190000-199999",
+      "sha256": "c15ce10ddf63c079add636ea97cc86027c39d1d1d80bbe262655565ce472bc49",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.190000-199999"
+    },
+    {
+      "name": "allcurves.200000-209999",
+      "sha256": "8d857c3e2add7eaabce468cea65570f289ec6d03b5ce60eec1e75b6867328986",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.200000-209999"
+    },
+    {
+      "name": "alldegphi.200000-209999",
+      "sha256": "d891a5e462f54163af452d537dd3939e6df18939d9df96a11000a896b1312a2b",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.200000-209999"
+    },
+    {
+      "name": "allcurves.210000-219999",
+      "sha256": "f5589342a67280d94f14d24c125d05a92eeebddb54b1d3779f6520a5e97b92e1",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.210000-219999"
+    },
+    {
+      "name": "alldegphi.210000-219999",
+      "sha256": "79c2b5b05c83d811a1b7a84c5c8e0d89d4efb25a2baeeddb968e29ce17cc3994",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.210000-219999"
+    },
+    {
+      "name": "allcurves.220000-229999",
+      "sha256": "f4fba3c93efa5c090ea7f5c7256f6841f467596e0291cbe7b176c09c51420357",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.220000-229999"
+    },
+    {
+      "name": "alldegphi.220000-229999",
+      "sha256": "38e9f681b77d66ffb5c31569833c4460648c6c381d22a3017c8b025ae1efec9c",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.220000-229999"
+    },
+    {
+      "name": "allcurves.230000-239999",
+      "sha256": "721c9ad7cdfde7b4c4574113952c4ec45cd9ff04e49b436af1ef419c0a7fc4d4",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.230000-239999"
+    },
+    {
+      "name": "alldegphi.230000-239999",
+      "sha256": "be3976400f92347e2c9fac0b648b08c04862618a06a6b2f0c3c3bc9840ae988d",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.230000-239999"
+    },
+    {
+      "name": "allcurves.240000-249999",
+      "sha256": "3c7ce8812e98bcf51ec9741c63839a04811b193af249d3e6d83ce28a17e83871",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.240000-249999"
+    },
+    {
+      "name": "alldegphi.240000-249999",
+      "sha256": "d35246cee09c4f9d5fe8c49db31dc8984da470994482526453eb80726a93f7a1",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.240000-249999"
+    },
+    {
+      "name": "allcurves.250000-259999",
+      "sha256": "cd178956f86f93c065ab36ad84a2726b6eddf606cad8fe57c19e1ab1f093f3de",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.250000-259999"
+    },
+    {
+      "name": "alldegphi.250000-259999",
+      "sha256": "4767a866e1169249c4e6fcef0921cdab4a0262bdb2f0cd5d75ca234b224ea51c",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.250000-259999"
+    },
+    {
+      "name": "allcurves.260000-269999",
+      "sha256": "02fc9810a9469fa55f1e9689ffcebead9038c3ec8128d5f9442da08dfb8dbd3e",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.260000-269999"
+    },
+    {
+      "name": "alldegphi.260000-269999",
+      "sha256": "26546bf10479ad24ffa828718679799d14176a679d29eece2ea85869afcf5bc2",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.260000-269999"
+    },
+    {
+      "name": "allcurves.270000-279999",
+      "sha256": "f2a5fe19ce2fbad9cddba261ca991bd97aae62cb45554f24246b6616c862c55a",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.270000-279999"
+    },
+    {
+      "name": "alldegphi.270000-279999",
+      "sha256": "504fc868f2dba12d237f9e661ed0d4256b00167ce7bda644b632316ae0a52af0",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.270000-279999"
+    },
+    {
+      "name": "allcurves.280000-289999",
+      "sha256": "632a9eca0a78b9f6868bbb1a1ac38f83fd81864f687e580e01b5ab9e3935e1b9",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.280000-289999"
+    },
+    {
+      "name": "alldegphi.280000-289999",
+      "sha256": "54de6449d9072585fe250447d69ba8942908fcd21fecdf573b84a572f522c336",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.280000-289999"
+    },
+    {
+      "name": "allcurves.290000-299999",
+      "sha256": "5f665d88859e8bb1766de3c270a8d01d20b9384b3fdc6c8197877ba9353f8fb8",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.290000-299999"
+    },
+    {
+      "name": "alldegphi.290000-299999",
+      "sha256": "541275cfbb8c7c347de9901f35671f56dd7990e4df65f6fa70be873ef2849778",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.290000-299999"
+    },
+    {
+      "name": "allcurves.300000-309999",
+      "sha256": "12c1ce97ba122a713a031bf1f0cb9ca59cafd9eef37017b884636ece7ca3bedb",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.300000-309999"
+    },
+    {
+      "name": "alldegphi.300000-309999",
+      "sha256": "879893fc03fed6d834c6942efb2244d7215806b7683e51d1c3d9451c15309384",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.300000-309999"
+    },
+    {
+      "name": "allcurves.310000-319999",
+      "sha256": "8a3123e787383672d5720dc8e4fe5c0c03fee562407ca72e0bc4e726637c0993",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.310000-319999"
+    },
+    {
+      "name": "alldegphi.310000-319999",
+      "sha256": "20c9008eb8cc3be3cdc0414d58f30887d29710a8f82ca1c651325760a3caab6b",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.310000-319999"
+    },
+    {
+      "name": "allcurves.320000-329999",
+      "sha256": "2488c8d08feb3b7587ac66fef8c062c2407b28b02e263eb187aca8d8095f3bc7",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.320000-329999"
+    },
+    {
+      "name": "alldegphi.320000-329999",
+      "sha256": "305d0486d85fb9c47178a17c6c03f157a74ea05470cda0709f9e0c35c2666581",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.320000-329999"
+    },
+    {
+      "name": "allcurves.330000-339999",
+      "sha256": "fea0ee0a2ad7304e38b1dd8040181cba63f323b859f27ed5ffe845a13a728da3",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.330000-339999"
+    },
+    {
+      "name": "alldegphi.330000-339999",
+      "sha256": "01cc069810c05cfcf7f0f439d0416dad9fa3faaf72f0c5823c7bdf20d6eace4c",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.330000-339999"
+    },
+    {
+      "name": "allcurves.340000-349999",
+      "sha256": "abc868d88f982cbcfca703503ad9eb1e7c954ea3229a3cefbe78b3afa9335b10",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.340000-349999"
+    },
+    {
+      "name": "alldegphi.340000-349999",
+      "sha256": "2419d878b28f5244d5d90e578fd57f63f4a745cc697c4a0d72bf6dd43d31eb36",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.340000-349999"
+    },
+    {
+      "name": "allcurves.350000-359999",
+      "sha256": "f851711970f2d5c830f508ea1bbfa5767f0ce9c111c8ee1904378ae496527bcd",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.350000-359999"
+    },
+    {
+      "name": "alldegphi.350000-359999",
+      "sha256": "227ff88dd0266a607da8ac00b9d0b49d17e7f92eb123ee23dab9a249fc7de8e9",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.350000-359999"
+    },
+    {
+      "name": "allcurves.360000-369999",
+      "sha256": "2a1610201c179e0f5be2a5bf165e1cde98e632f82caa97fdecf8900b67c67e5e",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.360000-369999"
+    },
+    {
+      "name": "alldegphi.360000-369999",
+      "sha256": "98b6c4361d8ac616bb84de53d7b9ec9075753a52110041554f8d47603af7117f",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.360000-369999"
+    },
+    {
+      "name": "allcurves.370000-379999",
+      "sha256": "74512fcbf1a1746937c0c6658a8694ea8e327ba2ce322038f3de4f3944e0f2a1",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.370000-379999"
+    },
+    {
+      "name": "alldegphi.370000-379999",
+      "sha256": "34e430b1dd548cfe49265feda9ec4a191c6cd3bb4bfce9ea1217a8c27b2c80b8",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.370000-379999"
+    },
+    {
+      "name": "allcurves.380000-389999",
+      "sha256": "1f23455f8530fc8966c048df80b2c7d85eb60dcf0441a9ad618f360c874305ed",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.380000-389999"
+    },
+    {
+      "name": "alldegphi.380000-389999",
+      "sha256": "163406616183977eef56a95e50f2b273b53a8c3e439d7cf6f5e36f6d20ec222b",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.380000-389999"
+    },
+    {
+      "name": "allcurves.390000-399999",
+      "sha256": "a9cfd38213e185cf20a3373ec9c3593efc121ebd793f6f1a22d29591eae40736",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.390000-399999"
+    },
+    {
+      "name": "alldegphi.390000-399999",
+      "sha256": "b79ad0350b2ff45a01909376960aa4dbb9ac1b629c7b4de03e2de2062c7ed734",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.390000-399999"
+    },
+    {
+      "name": "allcurves.400000-409999",
+      "sha256": "c43f864f143f938e4034f3429ded64ab3d2d48a41395daa74462eee36ec709e2",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.400000-409999"
+    },
+    {
+      "name": "alldegphi.400000-409999",
+      "sha256": "e8a7b2b1e71bbf534db1a9d07b7cd344edd9f8dd1b3f6a45be3c400aa0ccb8a7",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.400000-409999"
+    },
+    {
+      "name": "allcurves.410000-419999",
+      "sha256": "1d7bbe905775112faae15b26369b3af139bb55d97aee1d6504f59310783c07e7",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.410000-419999"
+    },
+    {
+      "name": "alldegphi.410000-419999",
+      "sha256": "50f55315e890a96bacc21bdd67e5cdd21e6deed89e296d1d8f7715795d45551e",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.410000-419999"
+    },
+    {
+      "name": "allcurves.420000-429999",
+      "sha256": "cc305cd0690d4ceea42adbe063c6353cdde668e633665700cb7512d9ac1a3fac",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.420000-429999"
+    },
+    {
+      "name": "alldegphi.420000-429999",
+      "sha256": "b149cb96a464c237b95da290afb9b44c103e562160b4622f5baf0efcf50dfaad",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.420000-429999"
+    },
+    {
+      "name": "allcurves.430000-439999",
+      "sha256": "3d67205314818b744027ca64a24ea002aa52ae7d7de3f0159f07b9113b7b049e",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.430000-439999"
+    },
+    {
+      "name": "alldegphi.430000-439999",
+      "sha256": "84243b811ace3e9ff0bdcbc09ee6e378efbff8b15d5133d1bb3f823402f7ed49",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.430000-439999"
+    },
+    {
+      "name": "allcurves.440000-449999",
+      "sha256": "470b0ad6213c0083101a4e37dfa6792a4952b26a0810d6ace82343acfb07ffcd",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.440000-449999"
+    },
+    {
+      "name": "alldegphi.440000-449999",
+      "sha256": "1e9897a622f539f6fa96dd91dfbb895faf455fdd74cb4a0fec89a9915a060b6a",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.440000-449999"
+    },
+    {
+      "name": "allcurves.450000-459999",
+      "sha256": "8fbdb29037eeb07129c0732c50a9008d1f8d2064b14554ad68f17d513dff3612",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.450000-459999"
+    },
+    {
+      "name": "alldegphi.450000-459999",
+      "sha256": "c872363122476f380f916e85eb91f23b15ee3c6c75a753fdae22af6989339796",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.450000-459999"
+    },
+    {
+      "name": "allcurves.460000-469999",
+      "sha256": "b59eb074b9237f9edbebf00c2caae8b76b79e0c93aabf34c133f6778d963c170",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.460000-469999"
+    },
+    {
+      "name": "alldegphi.460000-469999",
+      "sha256": "f74f9b6e85fd2e09334d22a0a0a0d96a1e913a7e28ebaaaf8532ec1306ed8a7f",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.460000-469999"
+    },
+    {
+      "name": "allcurves.470000-479999",
+      "sha256": "0ded61ce4b6d1f495e6353f5f83b25b0a35cc2c01ed7de8effc594824c410534",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.470000-479999"
+    },
+    {
+      "name": "alldegphi.470000-479999",
+      "sha256": "d6936074b4d01ec4205026aff58f6758753d6d087b9013dfddf92b013c37da82",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.470000-479999"
+    },
+    {
+      "name": "allcurves.480000-489999",
+      "sha256": "8e98cf3eacafe377b0a613b747b99f4049cec9fcf69f468bd3b9ca741823dc18",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.480000-489999"
+    },
+    {
+      "name": "alldegphi.480000-489999",
+      "sha256": "5de8df6c6137a736abb628ff915e2f2640ef7f421793f72659ca25c2fc967619",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.480000-489999"
+    },
+    {
+      "name": "allcurves.490000-499999",
+      "sha256": "863cce8b0706eee957d9001987821393a643fa5de1c2c91db6d513b1cda3d1cd",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/allcurves/allcurves.490000-499999"
+    },
+    {
+      "name": "alldegphi.490000-499999",
+      "sha256": "e8ec5bdb24a6f0bb759f3531adee4c081aa76dd66a664e1dd53e7271d21dfdbe",
+      "url": "https://raw.githubusercontent.com/JohnCremona/ecdata/25cec5ecfec8b9f016eb1631ac633194c2bed39f/alldegphi/alldegphi.490000-499999"
+    }
+  ]
+}
