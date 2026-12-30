@@ -1,0 +1,27 @@
+{
+  "ramified": {
+    "rows": 103837,
+    "direct": 93344,
+    "tight": 32215
+  },
+  "unramified": {
+    "rows": 22223,
+    "direct": 19935,
+    "tight": 6808
+  },
+  "scalar, real": {
+    "rows": 2855,
+    "direct": 2686,
+    "tight": 407
+  },
+  "scalar, imaginary": {
+    "rows": 7815,
+    "direct": 7083,
+    "tight": 2055
+  },
+  "total": {
+    "rows": 136730,
+    "direct": 123048,
+    "tight": 41485
+  }
+}

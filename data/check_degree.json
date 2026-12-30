@@ -1,0 +1,92 @@
+{
+  "batch": {
+    "equality": {
+      "count": 167,
+      "max_gap": 0,
+      "min_gap": 0,
+      "primes": 17181755
+    },
+    "rank4": {
+      "count": 6,
+      "max_gap": 7,
+      "min_gap": 1,
+      "primes": 4396871
+    },
+    "squares": {
+      "count": 14,
+      "max_gap": 10,
+      "min_gap": 1,
+      "primes": 535011
+    }
+  },
+  "integer": [
+    {
+      "N": 11,
+      "blocks": 484,
+      "cut": 1009,
+      "length": 65537,
+      "mode": "cusps",
+      "moments": 5808,
+      "omitted": 27377
+    },
+    {
+      "N": 614066,
+      "blocks": 466,
+      "cut": 1009,
+      "length": 49149,
+      "mode": "cusps",
+      "moments": 5592,
+      "omitted": 19667
+    },
+    {
+      "N": 106276,
+      "blocks": 484,
+      "cut": 1009,
+      "length": 65537,
+      "mode": "primitive",
+      "moments": 5808,
+      "omitted": 19430
+    },
+    {
+      "N": 916,
+      "blocks": 467,
+      "cut": 997,
+      "length": 50011,
+      "mode": "primitive",
+      "moments": 5604,
+      "omitted": 14158
+    },
+    {
+      "N": 1585081,
+      "blocks": 467,
+      "cut": 1259,
+      "length": 50011,
+      "mode": "primitive",
+      "moments": 5604,
+      "omitted": 13787
+    },
+    {
+      "N": 1849,
+      "blocks": 452,
+      "cut": 40009,
+      "length": 40009,
+      "mode": "primitive",
+      "moments": 5424,
+      "omitted": 0
+    }
+  ],
+  "kernel": [
+    {
+      "N": 11,
+      "direct": "[0.99999999999999999816170357763 +/- 8.85e-30]",
+      "grid": "[1.000000000000 +/- 1.40e-14]",
+      "regular": "[1.000000000000 +/- 1.40e-14]"
+    },
+    {
+      "N": 1849,
+      "direct": "[209.99999997205640064319614150392149724 +/- 7.91e-36]",
+      "grid": "[210.000 +/- 3.94e-4]",
+      "regular": "[210.000 +/- 3.94e-4]"
+    }
+  ]
+}

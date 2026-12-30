@@ -106,10 +106,86 @@ def screens():
     print('Recounted the 615 numerical screens. This does not certify the numerical degrees.', flush=True)
 
 
+def interval_checks():
+    """Recheck the recorded enclosures with exact rational arithmetic."""
+    from fractions import Fraction
+    import re
+    from ranks import check_points
+
+    def bounds(text):
+        mid, radius = text.removeprefix('[').removesuffix(']').split(' +/- ')
+        x, eps = Fraction(mid), Fraction(radius)
+        assert eps >= 0
+        return x-eps, x+eps
+
+    def check(record, level, model, rank, expected):
+        assert (record['N'],record['A'],record['rank']) == (level,model,rank)
+        lo, lo_top = bounds(record['lower'])
+        hi_bot, hi = bounds(record['upper'])
+        m = record['degree']
+        assert m == expected and v2(m) == record['valuation']
+        assert m-1 < lo <= lo_top < m < hi_bot <= hi < m+1, level
+        # Each possible rational prime-degree isogeny needs a stable line.
+        remaining = {2,3,5,7,11,13,17,19,37,43,67,163}
+        a,b,c,d,e = model
+        for p,ap,removed in record['isogeny']:
+            assert p>=2 and spf[p]==p and delta(*model)%p
+            count = sum((y*y+a*x*y+c*y-x**3-b*x*x-d*x-e)%p==0
+                        for x in range(p) for y in range(p))
+            assert p-count == ap
+            for ell in removed:
+                assert p!=ell and all((t*t-ap*t+p)%ell for t in range(ell))
+                remaining.remove(ell)
+        assert not remaining
+        assert re.fullmatch('[0-9a-f]{64}',record['traces'])
+
+    models = {l:(int(re.match(r'\d+',l)[0]),A,r,m)
+              for l,A,r,m,*_ in load(DATA/'cubics.json')}
+    four = {l:(N,A,r,m) for l,(A,N,r,hi,m,v) in load(DATA/'rank4.json').items()}
+    squares = {str(p):(p*p,A,r,m)
+               for p,h,A,r,hi,c,m,g in load(DATA/'squares.json') if r>=2}
+    report = load(DATA/'check_degree.json')
+    counts = report['batch']
+    assert [len(group) for group in (models,four,squares)] == [167,6,14]
+    for group,expected in [('equality',models),('rank4',four),('squares',squares)]:
+        data=load(DATA/('tame_'+group+'.json'))
+        assert set(data)==set(expected) and counts[group]['count']==len(data)
+        for label,row in data.items():
+            check(row,*expected[label])
+            if group=='squares':
+                a,b,c,d,e=row['A']
+                T=[0,a*a+4*b,0,8*(a*c+2*d),16*(c*c+4*e)]
+                pts=[]
+                for u,v,w,z in row['points']:
+                    x,y=Fraction(u,v),Fraction(w,z)
+                    X,Y=4*x,4*(2*y+a*x+c)
+                    pts.append([X.numerator,X.denominator,Y.numerator,Y.denominator])
+                assert len(pts)==row['rank']
+                assert check_points(T,pts,delta(*T))==row['independence']
+        gaps=[v['valuation']-v['rank'] for v in data.values()]
+        assert counts[group]==dict(count=len(data),primes=sum(v['primes'] for v in data.values()),
+                                   min_gap=min(gaps),max_gap=max(gaps))
+        if group=='squares':assert gaps.count(1)==5
+    other=load(DATA/'rank4_certified.json')
+    assert set(other)==set(four)
+    for key,row in other.items():
+        check(row,*four[key])
+    assert counts['equality']['primes']==17181755
+    assert sum(x['length'] for x in report['integer'])==320254
+    assert sum(x['moments'] for x in report['integer'])==33840
+    ordinary=load(DATA/'ordinary.json')
+    total=ordinary.pop('total')
+    assert total=={k:sum(row[k] for row in ordinary.values()) for k in total}
+    assert total==dict(rows=136730,direct=123048,tight=41485)
+    print('Verified 193 recorded intervals on 187 curves and all prime-isogeny exclusions.', flush=True)
+    print('Recomputing the intervals and the ordinary subset requires the separate scripts.', flush=True)
+
+
 if __name__ == '__main__':
     verify_hashes()
     census()
     screens()
-    for name in ('ranks','witnesses','gaussian'):
+    interval_checks()
+    for name in ('ranks','witnesses','gaussian','rank4_twists','last_twist'):
         subprocess.run([sys.executable, '-B', str(ROOT/'code'/(name+'.py'))], check=True)
     print('All offline checks passed.')

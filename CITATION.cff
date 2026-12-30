@@ -5,12 +5,12 @@ type: dataset
 authors:
   - name: Slop Dealer
     website: https://slopdealer.com
-version: "1.0.0"
-date-released: "2026-12-29"
+version: "1.1.0"
+date-released: "2026-12-30"
 license: MIT
 repository-code: "https://github.com/slopdealer/watkins-quadratic-twists"
 url: "https://slopdealer.com/research/papers/nt-001/"
-abstract: "Among 356,940 elliptic curves of composite conductor below 500,000 and rank at least two, just 167 meet the divisibility predicted by Watkins exactly. All 167 have conductor 4p or 4p² for an odd prime p. We give a lower bound for the extra powers of two in every fixed quadratic twist family. Whether one extra factor always occurs outside those two conductor shapes remains open."
+abstract: "Of 356,940 elliptic curves of composite conductor below 500,000 and rank at least two, 167 meet Watkins’s bound exactly. We independently recover all 167 modular degrees and show that every nonidentity quadratic twist of each curve gains at least one extra factor of two over the rank bound. We prove a uniform bound for the twists of six rank-four curves. The general question remains open."
 keywords:
   - elliptic curves
   - Watkins conjecture
@@ -24,5 +24,5 @@ preferred-citation:
   authors:
     - name: Slop Dealer
   year: 2026
-  version: "1.0.0"
+  version: "1.1.0"
   url: "https://slopdealer.com/research/papers/nt-001/"

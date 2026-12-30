@@ -2,15 +2,15 @@
   "title": "Watkins’s conjecture and extra powers of two in quadratic twists",
   "upload_type": "publication",
   "publication_type": "preprint",
-  "version": "1.0.0",
-  "publication_date": "2026-12-29",
+  "version": "1.1.0",
+  "publication_date": "2026-12-30",
   "creators": [
     {
       "name": "Slop Dealer",
       "affiliation": "Slop Dealer Research Institute"
     }
   ],
-  "description": "Among 356,940 elliptic curves of composite conductor below 500,000 and rank at least two, just 167 meet the divisibility predicted by Watkins exactly. All 167 have conductor 4p or 4p² for an odd prime p. We give a lower bound for the extra powers of two in every fixed quadratic twist family. Whether one extra factor always occurs outside those two conductor shapes remains open.",
+  "description": "Of 356,940 elliptic curves of composite conductor below 500,000 and rank at least two, 167 meet Watkins’s bound exactly. We independently recover all 167 modular degrees and show that every nonidentity quadratic twist of each curve gains at least one extra factor of two over the rank bound. We prove a uniform bound for the twists of six rank-four curves. The general question remains open.",
   "keywords": [
     "elliptic curves",
     "Watkins conjecture",

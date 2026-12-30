@@ -64,7 +64,7 @@ $$
  }
 $$
 
-In particular if $V(E)\ge r(E)$, then $b(E^D)\ge\omega(D)-\epsilon\mathbf{1}_{163\mid D}$. **Every nonidentity twist of each of the 166 prime-discriminant cases gains at least one.** For the cyclic curve the sole nonidentity twist left undecided by this inequality is $D=-163$, which still has conductor $4\cdot163^2$. This explains why twisting the observed equality cases is ineffective as a way to produce further equality outside the two shapes. It does not classify all possible base curves.
+In particular if $V(E)\ge r(E)$, then $b(E^D)\ge\omega(D)-\epsilon\mathbf{1}_{163\mid D}$. **Every nonidentity twist of each of the 166 prime-discriminant cases gains at least one.** For the cyclic curve the sole nonidentity twist left undecided by this inequality is $D=-163$, which still has conductor $4\cdot163^2$. The [separate calculation](LAST-TWIST.md) gives $s=2$ and $v_2(m)=3$ in that case.
 
 **Which degree inputs are certified?** [witnesses.gp](code/witnesses.gp) computes the Hecke eigenspaces at $2,3,5,7$. Each has dimension two already, so it is the full subspace of the desired newform by modularity and multiplicity one. The integral lattice on this subspace is the pullback from the optimal quotient, since its kernel is connected. The absolute off-diagonal entry of the intersection pairing is the degree, by the pullback formula for cup products. The PARI/GP check also verifies that each rational isogeny class is a singleton and computes the Manin multiplier by the unconditional modular-symbol algorithm. See the PARI documentation for [mspetersson](https://pari.math.u-bordeaux.fr/dochtml/html/Modular_symbols.html#mspetersson) and [ellmaninconstant with flag 0](https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html#ellmaninconstant).
 
@@ -75,7 +75,7 @@ In particular if $V(E)\ge r(E)$, then $b(E^D)\ge\omega(D)-\epsilon\mathbf{1}_{16
 | $1028\mathrm a1$ | $[0,1,0,-10,9]$ | 132 | 1 | 2 |
 | $1324\mathrm a1$ | $[0,1,0,3,4]$ | 108 | 1 | 2 |
 
-Thus the last three give unconditional all-twist results by the boxed inequality. For the other 164 equality bases, the numerical premise $V(E)=r(E)$ comes from the pinned modular degrees, singleton classes, and [46 separate optimality and Manin files](data/manin.json) reporting $c=1$. These are data-dependent applications of the inequality. The unconditional descent and the inequality with explicit $V(E)-r(E)$ hold independently of those files.
+These four computations give the degree and multiplier directly by modular symbols. We now also have [independent enclosures](DEGREE-SUM.md) for all 167 equality bases. With the Manin input in §6, these give $V(E)=r(E)$ throughout. The [46 optimality and Manin files](data/manin.json) provide an additional check.
 
 ## 4. A prime-conductor family that attains the proposed bound
 
@@ -112,3 +112,35 @@ For the first, the minimal equation is $y^2+xy+y=x^3-358x-2250723$. Points $(297
 For the second, translating $X=x+26$ on the monic twist gives the model in the script. For the third, the rank bound is $2+0+2-1=3$ by the real-component improvement. For these last two the statements needed here are $v_2(m)\ge3$ and $v_2(m)\ge12$, respectively. No general Manin conjecture is needed.
 
 The third example is also $t=2$ in [Theorem B](TWISTS.md), with $F=-16339/512000=-81695/1600^2$. For this particular base the two roots 5 and 19 modulo 53 give independent quadratic-character tests on the two constructed points whenever $t\equiv2\bmod53$. Thus one can also obtain an elementary infinite family with unbounded surplus by imposing $v_q(t^2+1)=1$ at any finite list of additional good primes $q\equiv1\bmod4$ by CRT. Each contributes at least one and appears in the twist squareclass.
+
+## 6. Recovering the actual degrees in §5
+
+
+There is a way to obtain $m$ itself in all three examples. It needs more than the unit-at-two assertion used above.
+
+**Optimality.** [Mazur's theorem on rational prime isogenies](https://www.math.columbia.edu/~goldfeld/Mazur-Goldfeld1978.pdf#page=2) leaves only the primes up to 19 and $37,43,67,163$. [witnesses.py](code/witnesses.py) checks the following list by direct point counts. For each possible prime $\ell$ at least one listed good prime $p\ne\ell$ has $X^2-a_p X+p$ irreducible modulo $\ell$. This forbids a stable line. The test at $\ell=2$ is odd trace for odd $p$.
+
+| Base | Pairs $(p,a_p)$ sufficient to exclude every prime degree |
+|---|---|
+| $433\mathrm a1$ | $(2,-1),(3,-2),(5,-4),(7,-3)$ |
+| $1324\mathrm a1$ | $(3,-2),(5,-3),(7,-4),(11,-2)$ |
+| $916\mathrm c1$ | $(3,-3),(5,-3),(11,-3),(17,-7)$ |
+
+A quadratic twist preserves all stable lines by scalar twisting, including when the twist is ramified at a listed test prime. This applies to the representation globally. A minimal isogeny to a different member of the class would have nontrivial cyclic kernel, by factoring out full multiplication kernels. A prime order subgroup of that kernel would be stable. Thus each twisted curve is optimal.
+
+**Manin multiplier.** We can now apply [Chi, Liu and Nie, Theorem 1.1](https://arxiv.org/abs/2610.25672). Only their special case with no rational two-torsion is required. Here is the short version of the argument in this case, to make the input precise. It uses the unbounded denominators theorem and the congruence argument for isogeny lifts in that paper, also used by [Qiyue Tang, Lemmas 2.1 and 2.2](https://hexagonmath.org/pdf/2611.00285v1). It does not require the last step on Igusa curves in Chi, Liu and Nie.
+
+Let $c>0$ be the multiplier of the based optimal map $\phi$. At every prime $p\mid c$ the curve is additive by [Česnavičius, Theorem 1.2](https://arxiv.org/pdf/1703.02951#page=2). At such a prime the formal logarithm $L$ for a minimal parameter is integral with linear term one. To see this, $[p](T)\in pT\mathbb Z_p[[T]]$ since the smooth additive special fiber is killed by $p$. In $pL(T)=L([p]T)$, comparing the coefficient of $T^n$ for $n>1$ gives $p(1-p^{n-1})L_n$ divisible by $p$ if all earlier coefficients are integral. The compositional inverse is integral too. The coefficient $a_{pn}$ vanishes for every $n$. Consequently the analytic lift $\psi$ through $[c]$ starting at $O$ has integral expansion at $p$ since its logarithm is $\sum a_n q^n/n$. At other primes use the integral expansion of $\phi$ on the smooth Tate neighborhood of the cusp (Néron mapping property) and the integral inverse of $[c]$. Its lifted parameter is therefore $q+O(q^2)$ with coefficients in $\mathbb Z$, up to choice of sign.
+
+We spell out the monodromy argument. The map on the upper half-plane changes by constant translations in $E[c]$ under $\Gamma_0(N)$. Its stabilizer has finite index and contains every parabolic since the covering $[c]$ is étale over the value at each cusp. The meromorphic functions $x(\psi),y(\psi)$ have integral Laurent expansions by the leading unit just proved. Their interior poles can be cleared by a common polynomial in $j$ with integer coefficients. Indeed they lie above points of $\phi^{-1}(O)$, an algebraic finite set. Multiply further by a high power of the modular discriminant to clear poles at all cusps. Apply [Calegari, Dimitrov and Tang, Theorem 1.0.1](https://arxiv.org/pdf/2109.09040#page=2) to the two resulting holomorphic forms. Hence the stabilizer contains a principal congruence subgroup, say modulo a multiple $L$ of $N$.
+
+It also contains $\Gamma_1(N)$. Modulo each prime power dividing $L$ we have all upper unipotents and all lower unipotents with parameter in $(N)$, using the two parabolic subgroups at infinity and zero. These choices can be made independently by the Chinese remainder theorem. Where $N$ is a unit they generate the special linear group. Else a matrix in $\Gamma_1(N)$ has upper-left entry $u\equiv1\bmod N$ a unit, so eliminate its off-diagonals. With $U,V$ denoting upper and lower unipotents the remaining diagonal equals
+
+$$
+       \operatorname{diag}(u,u^{-1})
+            =U(1)V(u-1)U(-u^{-1})V(-u(u-1)).
+$$
+
+Thus the lift is a map on $X_1(N)$ and the diamond translations are rational. Indeed it is a lift of an algebraic map through a finite étale isogeny, so is defined over $\overline{\mathbb Q}$ by the connected components of the pullback. Each Galois conjugate differs by a constant in $E[c]$. Taking the difference under any diamond, defined over $\mathbb Q$, removes that constant. Optimality makes the translations exhaust $E[c]$, since connected kernel on the Jacobian gives surjectivity on integral homology. The Weil pairing now gives $c\mid2$, and $E(\mathbb Q)[2]=0$ gives $c=1$.
+
+Hence all three values printed as $m/c^2$ in §5 are the actual modular degrees with this additional argument. In particular the second example also gives **exact** gap one. The first valuation follows already from §5.
